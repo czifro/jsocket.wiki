@@ -7,7 +7,7 @@ JSocket, and all subclasses, was created with the idea of making it easier to cr
 
 ##LISTED RELEASES##
 
-Details related to releases can be found here. This project is not a final release yet because there is more optimization to be done and more features to added.
+Details related to releases can be found [here](https://github.com/czifro/JSocket/wiki/Listed-Releases). This project is not a final release yet because there is more optimization to be done and more features to added.
 
 ##Development##
 
