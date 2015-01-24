@@ -1,1 +1,1 @@
-mm
+JSocket is released under the GNU GPL version 3.0 . Here are the [Terms and Conditions](http://www.gnu.org/licenses/gpl-3.0.txt).
