@@ -1,4 +1,4 @@
-#RELEASE 0.4.0 PRE-RELEASE#
+#RELEASE 0.4.0 UNSTABLE RELEASE#
 
 This release made many improvements and additions to the package. This is an unstable release, so there might be bugs.
 Release Jan. 24, 2015.
