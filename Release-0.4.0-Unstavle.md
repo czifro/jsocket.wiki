@@ -1,6 +1,6 @@
-#RELEASE 1.0.0 PRE-RELEASE#
+#RELEASE 0.4.0 PRE-RELEASE#
 
-This release made many improvements and additions to the package. This is a pre-release, so there might be bugs.
+This release made many improvements and additions to the package. This is an unstable release, so there might be bugs.
 Release Jan. 24, 2015.
 
 -  Restructured packages
