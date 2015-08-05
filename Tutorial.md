@@ -1,3 +1,5 @@
+Some example use lambda expression. Your Java configuration will need to be set appropriately for that.
+
 Instantiate a new Socket object using one of two methods below:
 
       // Use this:
@@ -25,7 +27,7 @@ Then wrap with one of the following classes
       
       sock.close();  // Closes Socket and I/O stream objects, inherited by all subclasses
    
-**MessageSocket** -- sends and receives strings, sample code:
+**MessageSocket** -- sends and receives strings, implementation 1:
 
       MessageSocket sock = new MessageSocket(conn);          // Wraps around Socket
   
@@ -35,6 +37,44 @@ Then wrap with one of the following classes
   
       String wholeMsg = sock.recv_all_msg(size);  // If message is large, use this to set new buffer size
       
+**MessageSocket** -- sends and receives strings, implementation 1:
+
+      // The following will configure MessageSocket to use a filtering function on the received message
+
+      MessageSocket sock = new MessageSocket(conn, (s) -> {
+          return s.replace('/', '-');
+      });
+
+      // Or you can use a predefined function from the FunctionTool class
+
+      sock.setDefaultFunction(FunctionTool.sanitizeFunction(FunctionType.ONLY_NULLS);
+
+      // Then you can use the following to have the lambda function be applied to the incoming message
+      // Following uses first configuration
+
+      String dateMessage = sock.recvSanitizedMsg() // incoming msg: 8/5/2015 -- dateMessage will have 8-5-2015
+
+      // Following uses second
+
+      String sanitizedMessage = sock.recvSanitizedMsg() // incoming: h\0e\0l\0l\0o\0 -- sanitizedMessage = hello
+
+      // If there is only one instance a certain function needs to be used, 
+      // the following allows a function to be used for a single instance
+
+      String msg = sock.recvSanitizedMsg((s) -> {
+          String clean = "";
+          for (char c : s.toCharArray())
+              if (c != '\0')
+                  clean += c;
+          clean = clean.replace("Bob", "Will");
+          return clean;
+      });
+
+      // This method has an overload that uses a boolean for a second argument that will tell the class to use 
+      // the function that was passed as the default for all following incoming requests
+
+      // this class is backwards compatible and still has old recv_msg() for programs still using it
+
 **ObjectSocket** -- sends and receives objects, converts objects to and from JSON, sample code:
 
       ObjectSocket sock = new ObjectSocket(conn);            // Wraps around Socket
