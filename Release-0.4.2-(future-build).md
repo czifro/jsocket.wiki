@@ -1,9 +1,13 @@
-#RELEASE 0.4.2 (future build)#
+#RELEASE 0.4.2 (stable)#
 
-This is a list of what hopefully will be in the future build.
+This build contains refactoring of features, as well as flexibility to the developer. Release August 4, 2015.
 
--  FileTransferSocket bugs will be addressed
-  -  files of truly arbitrary size will be transferrable (test file will be over a gigabyte in size, I will assume it will handle files larger than that)
-  -  current protocol will be analyzed for further enhancement
--  Project will have Maven support
-  -  Hopefully build statuses can be displayed on github readme
+-  Removed GPL 3.0 License and switched to MIT License
+-  Removed functionality of FileTransferSocket until bugs can be worked out.
+-  Deprecated StringTool class and replaced it with FunctionTool class
+  -  This is backwards compatible with previous iterations
+  -  Lambda expressions can now be used with MessageSocket class to create custom filtering functions
+    -  A predefined function for removing null bits is currently available
+-  Refactored JSON parser to separate class (JsonTool)
+  -  Developer can serialize and deserialize outside of ObjectSocket
+
