@@ -37,7 +37,7 @@ Then wrap with one of the following classes
   
       String wholeMsg = sock.recv_all_msg(size);  // If message is large, use this to set new buffer size
       
-**MessageSocket** -- sends and receives strings, implementation 1:
+**MessageSocket** -- with lambda functions, implementation 2:
 
       // The following will configure MessageSocket to use a filtering function on the received message
 
@@ -73,7 +73,7 @@ Then wrap with one of the following classes
       // This method has an overload that uses a boolean for a second argument that will tell the class to use 
       // the function that was passed as the default for all following incoming requests
 
-      // this class is backwards compatible and still has old recv_msg() for programs still using it
+      // this class is backwards compatible with implementation 1
 
 **ObjectSocket** -- sends and receives objects, converts objects to and from JSON, sample code:
 
