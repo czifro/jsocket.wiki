@@ -3,7 +3,7 @@ Welcome to the JSocket!
 
 ##PURPOSE##
 
-JSocket, and all subclasses, was created with the idea of making it easier to create TCP servers/clients. The idea is that you can create a connection and use one of the classes in the `net.jsock` package to begin sending and receiving data with all the grunt work of ensuring zero loss of data already done. `net.jsock` is an Open Source package and can be redistributed and/or modified.
+JSocket, and all subclasses, was created with the idea of making it easier to create TCP servers/clients. The idea is that you can create a connection and use one of the classes in the `net.jsock` package to begin sending and receiving data with all the grunt work of ensuring zero loss of data already done. `net.jsock` is an Open Source package and can be redistributed and/or modified as outlined by the MIT License.
 
 ##LISTED RELEASES##
 
